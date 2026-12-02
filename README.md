@@ -227,7 +227,7 @@ Open `http://localhost:5173` in your browser.
 
 Full-Stack Web Developer focused on building practical, high-converting, and scalable web applications.
 
-* **GitHub:** [@GodWithUs17](https://www.google.com/search?q=https://github.com/dev-godwithus)
+* **GitHub:** [@dev-godwithus](https://www.google.com/search?q=https://github.com/dev-godwithus)
 * **LinkedIn:** [oguntoke-emmanuel](https://www.google.com/search?q=https://linkedin.com/in/oguntoke-emmanuel)
 
 ```
